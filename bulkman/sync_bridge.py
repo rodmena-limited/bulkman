@@ -16,7 +16,7 @@ import threading
 from typing import Any, Callable, cast
 
 import anyio
-from anyio.abc import BlockingPortal
+from anyio.from_thread import BlockingPortal
 from resilient_circuit.storage import CircuitBreakerStorage
 
 from bulkman.config import BulkheadConfig, ExecutionResult

@@ -2,6 +2,15 @@
 
 All notable changes to bulkman are documented here.
 
+## [2.0.5] - 2026-12-28
+
+### Fixed
+
+- **`bulkman.sync_bridge` no longer uses the deprecated `anyio.abc.BlockingPortal`
+  alias.** anyio 4.16.0 emits a `DeprecationWarning` for it. The class is now
+  imported from `anyio.from_thread`, where every anyio version admitted by
+  `anyio>=4.0.0` provides it. No API or dependency change.
+
 ## [2.0.4] - 2026-09-19
 
 ### Changed
